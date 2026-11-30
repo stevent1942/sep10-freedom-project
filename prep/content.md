@@ -80,3 +80,4 @@ Topic: **X**
   * Fast distance short travel without the need of walking or traffic or redlights
   * Can fly in any direction
   * Expensive as a jetpack would require an immense amount of fuel
+  * Could be more accessible to the public like bikes or motorcycles or cars
