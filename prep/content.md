@@ -68,9 +68,10 @@ Topic: **X**
   * Instant long distant travel
   * Cheaper than planes and a massively shorter amount of time consumption
 * Memory Savers
-  * Save YOUR memories as a video tape
+  * Save YOUR memories as a Memory Tape
   * Used to capture events that you couldn't capture with a camera without having to be constantly recording
   * Really expensive as it digs into your memories, and also risky.
+  * Memory Tapes can be viewed by others, and will kind of be like VR where you experience their memory as if it was your own
 * Time Travel
   * Allows you to travel to different points of time to visit sites and places that have changed over the years
   * Will not let you directly interact with the world
