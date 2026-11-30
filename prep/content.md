@@ -69,6 +69,7 @@ Topic: **X**
   * Cheaper than planes and a massively shorter amount of time consumption
 * Memory Savers
   * Save YOUR memories as a Memory Tape
+  * Will most probably be a chip in your brain
   * Used to capture events that you couldn't capture with a camera without having to be constantly recording
   * Really expensive as it digs into your memories, and also risky.
   * Memory Tapes can be viewed by others, and will kind of be like VR where you experience their memory as if it was your own
@@ -81,3 +82,4 @@ Topic: **X**
   * Can fly in any direction
   * Expensive as a jetpack would require an immense amount of fuel
   * Could be more accessible to the public like bikes or motorcycles or cars
+  * Different jetpacks could be handed out with cheaper ones being slower and premium ones being fast and refined with better control
