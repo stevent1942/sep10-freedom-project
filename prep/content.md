@@ -50,7 +50,7 @@ Topic: **X**
   * Phones may vary in prices depending on the model, but you don't need the latest model to access all of the features, an old phone works fine as well.
   * [Picture of a Phone](https://cdn.thewirecutter.com/wp-content/media/2026/03/BEST-ANDROID-PHONES-2048px-9716.jpg?width=2048&quality=60&crop=2048:2048&auto=webp)
 * Battery
-  * Most thng used for touring has a battery lifespan or requires charging. A battery and a backup battery ensures you'll never run out of battery wherever you go, incase you get lost anywhere or one of your hardwares died.
+  * Most thng used for touring has a battery lifespan or requires charging. A battery and a backup battery ensures you'll never run out of battery wherever you go, incase you get lost anywhere or one of your hardwares died.  
   * Both a phone and camera requires charging to use, making a battery insanely useful. Other hardwares such as flashlights also use batteries allowing you to have multiple uses for a battery.
   * Batteries are relatively cheap, allowing you to stock up on them incase you ever need them and ou won't need to worry much about its cost.
   * [Picture of a Battery](https://www.harborfreight.com/media/catalog/product/cache/87bb6fe55719635edbf9f739e6fd104e/6/2/62586_W3.jpg?auto=webp&width=750&height=750&canvas=750,750&fit=bounds)
@@ -67,3 +67,11 @@ Topic: **X**
   * Allows you to teleport between other teleporters
   * Instant long distant travel
   * Cheaper than planes and a massively shorter amount of time consumption
+* Memory Savers
+  * Save YOUR memories as a video tape
+  * Used to capture events that you couldn't capture with a camera without having to be constantly recording
+  * Really expensive as it digs into your memories, and also risky.
+* Time Travel
+  * Allows you to travel to different points of time to visit sites and places that have changed over the years
+  * Will not let you directly interact with the world
+  * INSANELY risky and dangerous, as anything could go wrong, such as getting stuck in a point of time.
