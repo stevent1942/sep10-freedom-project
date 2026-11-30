@@ -75,3 +75,7 @@ Topic: **X**
   * Allows you to travel to different points of time to visit sites and places that have changed over the years
   * Will not let you directly interact with the world
   * INSANELY risky and dangerous, as anything could go wrong, such as getting stuck in a point of time.
+* Jetpacks
+  * Fast distance short travel without the need of walking or traffic or redlights
+  * Can fly in any direction
+  * Expensive as a jetpack would require an immense amount of fuel
