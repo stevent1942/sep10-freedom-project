@@ -19,6 +19,7 @@ Topic: **X**
 * Lower Accessibility (Higher cost and Harder to get)
   * Cameras, even the cheapest ones can cost a fortune, some may even cost half the amount of a car. But the pictures, moments, memories they capture are higher quality than what you can get with a regular phone camera.
   * Plane tickets, their costs vary on where you want to go to, so they can be extremely expensive. They are also a one time use making it hard for you to continue traveling, as you need 1 to and back from where you're going.
+  * Memory Savers, they will be a chip inside your brain that requires an immense amount of technology and hazards. This will be really expensive and not widely owned.
 
 ## Part A: existing technology
 
