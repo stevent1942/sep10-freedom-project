@@ -8,6 +8,8 @@ I came up with many ideas for my project with the help of shows and movies as we
 I finalized my project by organizing them by how accessible they were and adding or making new ideas to fill in spaces which seemed empty or dry.
 ### EDP
 I am now moving onto the planning part.
+### Skills
+I have developed many skills throughout making this project, most noticable is my brain, creating new ideas for projects and how they would work or help.
 
 [Previous](entry02.md) | [Next](entry04.md)
 
