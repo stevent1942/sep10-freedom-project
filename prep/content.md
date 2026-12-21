@@ -13,6 +13,7 @@ Topic: **X**
 
 * Moderately Accessibility (Low-ish Cost and widely owned)
   *  Phone, they have many and multiple uses, such as using apps or the camera. They can be used in most situations and give you access to a lot of stuff like youtube and google. They are globally popular and cheap depending on the model.
+  *  Teleporter, will become a cheaper and faster Plane ticket as well as being more accessible, as it won't have a passenger limit.
   *  Battery, they are relatively cheap depending on the size and can be used to power and charge many things, including your phone.
 
 * Lower Accessibility (Higher cost and Harder to get)
