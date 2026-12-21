@@ -1,7 +1,9 @@
 # Entry 3
-##### X/X/XX
+##### 12/19/26
 
-Text
+## Content Overview
+### Ideas
+I came up with many ideas for my project with the help of shows and movies as well as real world examples or predictions such as jetpacks to help me work and create more products for this project. Thinking about and brainsorming new gadgets or apps or ideas was my favorite part of this project.
 
 [Previous](entry02.md) | [Next](entry04.md)
 
