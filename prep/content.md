@@ -15,11 +15,13 @@ Topic: **X**
   *  Phone, they have many and multiple uses, such as using apps or the camera. They can be used in most situations and give you access to a lot of stuff like youtube and google. They are globally popular and cheap depending on the model.
   *  Teleporter, will become a cheaper and faster Plane ticket as well as being more accessible, as it won't have a passenger limit.
   *  Battery, they are relatively cheap depending on the size and can be used to power and charge many things, including your phone.
+  *  Jetpacks, they will be like bycicles but cost more like cars, as they will require fuel changes.
 
 * Lower Accessibility (Higher cost and Harder to get)
   * Cameras, even the cheapest ones can cost a fortune, some may even cost half the amount of a car. But the pictures, moments, memories they capture are higher quality than what you can get with a regular phone camera.
   * Plane tickets, their costs vary on where you want to go to, so they can be extremely expensive. They are also a one time use making it hard for you to continue traveling, as you need 1 to and back from where you're going.
   * Memory Savers, they will be a chip inside your brain that requires an immense amount of technology and hazards. This will be really expensive and not widely owned.
+  * Time Travel, they will allow you to travel through time, and because of how unworked it is or not refined, it will remain as a test rather than being accessible and usable.
 
 ## Part A: existing technology
 
